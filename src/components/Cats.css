@@ -1,0 +1,37 @@
+.attr-btn {
+  background-color: #1a6fc4;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 6px;
+}
+
+.attr-btn:hover {
+  background-color: #1558a0;
+}
+
+.attr-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 12px;
+  max-width: 669px;
+  margin-inline: auto;
+}
+
+.attr-btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.cats img {
+  width:500px;
+  height:300px;
+  margin-top: 25px;
+}

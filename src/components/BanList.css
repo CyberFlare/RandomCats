@@ -1,0 +1,10 @@
+.banlist {
+  width: 250px;
+  flex-shrink: 0;
+  text-align: center;
+  background-color: #888888;
+  height: 100vh;
+  padding-top: 12px;
+  font-size: 18px;
+  color: white;
+}
