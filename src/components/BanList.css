@@ -1,3 +1,9 @@
+.banlist ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
 .banlist {
   width: 250px;
   flex-shrink: 0;
@@ -7,4 +13,12 @@
   padding-top: 12px;
   font-size: 18px;
   color: white;
+}
+
+.banlist .attr-btn {
+  background-color: #c0392b;
+}
+
+.banlist .attr-btn:hover {
+  background-color: #a93226;
 }
